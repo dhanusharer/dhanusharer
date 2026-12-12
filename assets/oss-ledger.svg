@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" fill="none">
+  <style>
+    .kicker { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; font-weight: 700; fill: #F59E0B; letter-spacing: 2px; }
+    .title  { font-family: 'Segoe UI', -apple-system, Inter, sans-serif; font-size: 20px; font-weight: 700; fill: #F3F4F6; }
+    .kpi    { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #9CA3AF; }
+    .hdr    { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9px; font-weight: 700; fill: #6B7280; letter-spacing: 1.4px; }
+    .flap-r { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #F3F4F6; letter-spacing: 0.4px; }
+    .flap-n { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #F59E0B; }
+    .flap-d { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.2px; fill: #CBD5E1; letter-spacing: 0.3px; }
+    .flap-s { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.8px; font-weight: 700; letter-spacing: 1px; }
+    .foot   { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; fill: #6B7280; letter-spacing: 0.5px; }
+    .pulse  { animation: p 2.4s ease-in-out infinite; }
+    @keyframes p { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <!-- Seamless GitHub Dark Canvas -->
+  <rect width="960" height="356" fill="#0D1117"/>
+
+  <!-- Editorial Header Bar (No outer clutter box!) -->
+  <circle cx="29" cy="24" r="3" fill="#F472B6" class="pulse"/>
+  <text x="40" y="28" class="kicker">OPEN SOURCE DISPATCH BOARD  //  LIVE SYNC 2026-12-12</text>
+  <text x="24" y="54" class="title">Upstream Pull Requests &amp; Engineering Fixes</text>
+
+  <!-- Right-Aligned Summary Counters -->
+  <text x="936" y="48" text-anchor="end" class="kpi">
+    <tspan fill="#F472B6">6 MERGED</tspan>   ·   <tspan fill="#22D3EE">5 IN REVIEW</tspan>   ·   <tspan fill="#F59E0B">13 ISSUES</tspan>   ·   <tspan fill="#34D399">7+ UPSTREAM REPOS</tspan>
+  </text>
+
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Split-Flap Column Headers -->
+  <text x="30" y="86" class="hdr">REPOSITORY</text>
+  <text x="253" y="86" text-anchor="middle" class="hdr">PR ID</text>
+  <text x="308" y="86" class="hdr">ENGINEERING SCOPE</text>
+  <text x="883" y="86" text-anchor="middle" class="hdr">STATUS</text>
+
+  
+        <g transform="translate(0, 96)">
+          <!-- Tactile Split-Flap Tile Strip -->
+          <rect x="24" y="0" width="186" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="25" y1="12" x2="209" y2="12" stroke="#090C11" stroke-width="1"/>
+          <circle cx="35" cy="12" r="2.6" fill="#F472B6"/>
+          <text x="45" y="15.5" class="flap-r">KESTRA-IO/KESTRA</text>
+
+          <rect x="218" y="0" width="70" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="219" y1="12" x2="287" y2="12" stroke="#090C11" stroke-width="1"/>
+          <text x="253" y="15.5" text-anchor="middle" class="flap-n">#18816</text>
+
+          <rect x="296" y="0" width="526" height="24" rx="4" fill="#11161E" stroke="#1E2532" stroke-width="0.9"/>
+          <line x1="297" y1="12" x2="821" y2="12" stroke="#090C11" stroke-width="1" opacity="0.7"/>
+          <text x="308" y="15.5" class="flap-d">CORE · PURGEMETRICS TASK &amp; BULK METRIC PURGING</text>
+
+          <rect x="830" y="0" width="106" height="24" rx="4" fill="#2A1221" stroke="#F472B6" stroke-opacity="0.75" stroke-width="1"/>
+          <line x1="831" y1="12" x2="935" y2="12" stroke="#090C11" stroke-width="0.9" opacity="0.45"/>
+          <text x="883" y="15.5" text-anchor="middle" class="flap-s" fill="#FDA4AF">MERGED</text>
+        </g>
+        
+        <g transform="translate(0, 128)">
+          <!-- Tactile Split-Flap Tile Strip -->
+          <rect x="24" y="0" width="186" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="25" y1="12" x2="209" y2="12" stroke="#090C11" stroke-width="1"/>
+          <circle cx="35" cy="12" r="2.6" fill="#F472B6"/>
+          <text x="45" y="15.5" class="flap-r">KESTRA-IO/KESTRA</text>
+
+          <rect x="218" y="0" width="70" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="219" y1="12" x2="287" y2="12" stroke="#090C11" stroke-width="1"/>
+          <text x="253" y="15.5" text-anchor="middle" class="flap-n">#22999</text>
+
+          <rect x="296" y="0" width="526" height="24" rx="4" fill="#11161E" stroke="#1E2532" stroke-width="0.9"/>
+          <line x1="297" y1="12" x2="821" y2="12" stroke="#090C11" stroke-width="1" opacity="0.7"/>
+          <text x="308" y="15.5" class="flap-d">FLOWS · UNIT TESTS FOR BLOCK SELECTION &amp; OPS</text>
+
+          <rect x="830" y="0" width="106" height="24" rx="4" fill="#2A1221" stroke="#F472B6" stroke-opacity="0.75" stroke-width="1"/>
+          <line x1="831" y1="12" x2="935" y2="12" stroke="#090C11" stroke-width="0.9" opacity="0.45"/>
+          <text x="883" y="15.5" text-anchor="middle" class="flap-s" fill="#FDA4AF">MERGED</text>
+        </g>
+        
+        <g transform="translate(0, 160)">
+          <!-- Tactile Split-Flap Tile Strip -->
+          <rect x="24" y="0" width="186" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="25" y1="12" x2="209" y2="12" stroke="#090C11" stroke-width="1"/>
+          <circle cx="35" cy="12" r="2.6" fill="#F472B6"/>
+          <text x="45" y="15.5" class="flap-r">FOSSASIA/VOXBENTO</text>
+
+          <rect x="218" y="0" width="70" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="219" y1="12" x2="287" y2="12" stroke="#090C11" stroke-width="1"/>
+          <text x="253" y="15.5" text-anchor="middle" class="flap-n">#1418</text>
+
+          <rect x="296" y="0" width="526" height="24" rx="4" fill="#11161E" stroke="#1E2532" stroke-width="0.9"/>
+          <line x1="297" y1="12" x2="821" y2="12" stroke="#090C11" stroke-width="1" opacity="0.7"/>
+          <text x="308" y="15.5" class="flap-d">AUTH · RETURN 400 ON NON-STRING JSON FIELDS</text>
+
+          <rect x="830" y="0" width="106" height="24" rx="4" fill="#2A1221" stroke="#F472B6" stroke-opacity="0.75" stroke-width="1"/>
+          <line x1="831" y1="12" x2="935" y2="12" stroke="#090C11" stroke-width="0.9" opacity="0.45"/>
+          <text x="883" y="15.5" text-anchor="middle" class="flap-s" fill="#FDA4AF">MERGED</text>
+        </g>
+        
+        <g transform="translate(0, 192)">
+          <!-- Tactile Split-Flap Tile Strip -->
+          <rect x="24" y="0" width="186" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="25" y1="12" x2="209" y2="12" stroke="#090C11" stroke-width="1"/>
+          <circle cx="35" cy="12" r="2.6" fill="#F59E0B"/>
+          <text x="45" y="15.5" class="flap-r">APACHE/AIRFLOW</text>
+
+          <rect x="218" y="0" width="70" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="219" y1="12" x2="287" y2="12" stroke="#090C11" stroke-width="1"/>
+          <text x="253" y="15.5" text-anchor="middle" class="flap-n">#75214</text>
+
+          <rect x="296" y="0" width="526" height="24" rx="4" fill="#11161E" stroke="#1E2532" stroke-width="0.9"/>
+          <line x1="297" y1="12" x2="821" y2="12" stroke="#090C11" stroke-width="1" opacity="0.7"/>
+          <text x="308" y="15.5" class="flap-d">DATABRICKS · DEFERRABLE SQL SENSOR POLLING</text>
+
+          <rect x="830" y="0" width="106" height="24" rx="4" fill="#0D242C" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1"/>
+          <line x1="831" y1="12" x2="935" y2="12" stroke="#090C11" stroke-width="0.9" opacity="0.45"/>
+          <text x="883" y="15.5" text-anchor="middle" class="flap-s" fill="#67E8F9">IN REVIEW</text>
+        </g>
+        
+        <g transform="translate(0, 224)">
+          <!-- Tactile Split-Flap Tile Strip -->
+          <rect x="24" y="0" width="186" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="25" y1="12" x2="209" y2="12" stroke="#090C11" stroke-width="1"/>
+          <circle cx="35" cy="12" r="2.6" fill="#F59E0B"/>
+          <text x="45" y="15.5" class="flap-r">APACHE/BEAM</text>
+
+          <rect x="218" y="0" width="70" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="219" y1="12" x2="287" y2="12" stroke="#090C11" stroke-width="1"/>
+          <text x="253" y="15.5" text-anchor="middle" class="flap-n">#40768</text>
+
+          <rect x="296" y="0" width="526" height="24" rx="4" fill="#11161E" stroke="#1E2532" stroke-width="0.9"/>
+          <line x1="297" y1="12" x2="821" y2="12" stroke="#090C11" stroke-width="1" opacity="0.7"/>
+          <text x="308" y="15.5" class="flap-d">DATAFRAMES · PANDAS 3+ COMPATIBILITY SUPPORT</text>
+
+          <rect x="830" y="0" width="106" height="24" rx="4" fill="#0D242C" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1"/>
+          <line x1="831" y1="12" x2="935" y2="12" stroke="#090C11" stroke-width="0.9" opacity="0.45"/>
+          <text x="883" y="15.5" text-anchor="middle" class="flap-s" fill="#67E8F9">IN REVIEW</text>
+        </g>
+        
+        <g transform="translate(0, 256)">
+          <!-- Tactile Split-Flap Tile Strip -->
+          <rect x="24" y="0" width="186" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="25" y1="12" x2="209" y2="12" stroke="#090C11" stroke-width="1"/>
+          <circle cx="35" cy="12" r="2.6" fill="#F59E0B"/>
+          <text x="45" y="15.5" class="flap-r">KESTRA-IO/KESTRA</text>
+
+          <rect x="218" y="0" width="70" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="219" y1="12" x2="287" y2="12" stroke="#090C11" stroke-width="1"/>
+          <text x="253" y="15.5" text-anchor="middle" class="flap-n">#23286</text>
+
+          <rect x="296" y="0" width="526" height="24" rx="4" fill="#11161E" stroke="#1E2532" stroke-width="0.9"/>
+          <line x1="297" y1="12" x2="821" y2="12" stroke="#090C11" stroke-width="1" opacity="0.7"/>
+          <text x="308" y="15.5" class="flap-d">CORE · PURGE OUTPUTS &amp; CHECKPOINTS ON DELETE</text>
+
+          <rect x="830" y="0" width="106" height="24" rx="4" fill="#0D242C" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1"/>
+          <line x1="831" y1="12" x2="935" y2="12" stroke="#090C11" stroke-width="0.9" opacity="0.45"/>
+          <text x="883" y="15.5" text-anchor="middle" class="flap-s" fill="#67E8F9">IN REVIEW</text>
+        </g>
+        
+        <g transform="translate(0, 288)">
+          <!-- Tactile Split-Flap Tile Strip -->
+          <rect x="24" y="0" width="186" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="25" y1="12" x2="209" y2="12" stroke="#090C11" stroke-width="1"/>
+          <circle cx="35" cy="12" r="2.6" fill="#F59E0B"/>
+          <text x="45" y="15.5" class="flap-r">FOSSASIA/VOXBENTO</text>
+
+          <rect x="218" y="0" width="70" height="24" rx="4" fill="#131820" stroke="#222936" stroke-width="0.9"/>
+          <line x1="219" y1="12" x2="287" y2="12" stroke="#090C11" stroke-width="1"/>
+          <text x="253" y="15.5" text-anchor="middle" class="flap-n">#1536</text>
+
+          <rect x="296" y="0" width="526" height="24" rx="4" fill="#11161E" stroke="#1E2532" stroke-width="0.9"/>
+          <line x1="297" y1="12" x2="821" y2="12" stroke="#090C11" stroke-width="1" opacity="0.7"/>
+          <text x="308" y="15.5" class="flap-d">BOOTH · LIVE COORDINATOR NOTICES &amp; ALERTS</text>
+
+          <rect x="830" y="0" width="106" height="24" rx="4" fill="#0D242C" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="1"/>
+          <line x1="831" y1="12" x2="935" y2="12" stroke="#090C11" stroke-width="0.9" opacity="0.45"/>
+          <text x="883" y="15.5" text-anchor="middle" class="flap-s" fill="#67E8F9">IN REVIEW</text>
+        </g>
+        
+
+  <!-- Minimalist Footer Attribution -->
+  <line x1="24" y1="328" x2="936" y2="328" stroke="#21262D" stroke-width="1"/>
+  <text x="24" y="346" class="foot">ALSO CONTRIBUTED TO:  <tspan fill="#9CA3AF">python/mypy  ·  python/cpython  ·  calcom/cal.diy</tspan></text>
+  <text x="936" y="346" text-anchor="end" class="foot">AUTHORED:  <tspan fill="#F59E0B">dhanusharer/git-contribution-guide</tspan></text>
+</svg>

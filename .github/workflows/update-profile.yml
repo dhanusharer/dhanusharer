@@ -1,8 +1,8 @@
-name: Update NEURAL HUD Profile
+name: Sync Midnight Studio Bonsai & OSS Ledger
 
 on:
   schedule:
-    # Auto-refresh every 12 hours
+    # Auto-grow the Neural Bonsai & refresh the Open Source Split-Flap Ledger every 12h
     - cron: "0 */12 * * *"
   workflow_dispatch:
 
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  update-profile:
+  sync-studio:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,27 +21,21 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Generate Live Telemetry HUD SVG
+      - name: Grow Bioluminescent Neural Bonsai Tree SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: dhanusharer
-        run: python scripts/generate_telemetry.py
+        run: python scripts/generate_neural_bonsai.py
 
-      - name: Generate 3D Isometric Contribution Skyline SVG
+      - name: Refresh Open Source Split-Flap Dispatch Ledger
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: dhanusharer
-        run: python scripts/generate_3d_contrib.py
+        run: python scripts/generate_oss_ledger.py
 
-      - name: Generate Animated Neon Contribution Snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: dhanusharer
-          outputs: |
-            assets/snake-dark.svg?palette=github-dark&color_snake=00f0ff&color_dots=#0d1424,#1e3a5f,#5b21b6,#8b5cf6,#00f0ff
-
-      - name: Commit & Push Updated Visual Assets
+      - name: Commit & Push Updated Studio Assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/telemetry.svg assets/profile-3d-contrib.svg assets/snake-dark.svg
-          git diff --staged --quiet || (git commit -m "chore(hud): refresh live telemetry, 3D skyline & contribution snake" && git push)
+          git add assets/neural-bonsai.svg assets/oss-ledger.svg
+          git diff --staged --quiet || (git commit -m "chore(studio): bloom neural bonsai & sync OSS dispatch board" && git push)
