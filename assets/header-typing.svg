@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="88" viewBox="0 0 960 88" fill="none">
+  <defs>
+    <linearGradient id="hdr-line" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#10B981" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="txt-grad" x1="180" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <filter id="glow-sm" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .kicker { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 11px; letter-spacing: 3.2px; fill: #64748B; font-weight: 600; }
+    .headline { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 1.4px; fill: url(#txt-grad); }
+    .slide { opacity: 0; }
+    .s1 { opacity: 1; animation: cyc1 16s infinite ease-in-out 0s; }
+    .s2 { animation: cyc 16s infinite ease-in-out 4s; }
+    .s3 { animation: cyc 16s infinite ease-in-out 8s; }
+    .s4 { animation: cyc 16s infinite ease-in-out 12s; }
+    @keyframes cyc1 {
+      0%   { opacity: 1; transform: translateY(0px); }
+      21%  { opacity: 1; transform: translateY(0px); }
+      25%  { opacity: 0; transform: translateY(-8px); }
+      96%  { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes cyc {
+      0%   { opacity: 0; transform: translateY(8px); }
+      4%   { opacity: 1; transform: translateY(0px); }
+      21%  { opacity: 1; transform: translateY(0px); }
+      25%  { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .dot-pulse { animation: dp 2.4s infinite ease-in-out; }
+    @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+  </style>
+
+  <!-- Subtle top & bottom framing hairlines -->
+  <rect x="60" y="6" width="840" height="1.5" fill="url(#hdr-line)" opacity="0.65"/>
+  <rect x="140" y="81" width="680" height="1" fill="url(#hdr-line)" opacity="0.4"/>
+
+  <!-- Kicker Tag -->
+  <g transform="translate(480, 26)" text-anchor="middle">
+    <circle cx="-198" cy="-3.5" r="3" fill="#10B981" class="dot-pulse" filter="url(#glow-sm)"/>
+    <text x="6" y="0" class="kicker">NEURAL.HUD // DHANUSH A G // BENGALURU</text>
+  </g>
+
+  <!-- Cycling Headlines -->
+  <g text-anchor="middle" filter="url(#glow-sm)">
+    <text x="480" y="62" class="headline slide s1">AI SYSTEMS &amp; MULTI-AGENT ENGINEER</text>
+    <text x="480" y="62" class="headline slide s2">LLMs · DEEP LEARNING · DETERMINISTIC POLICY</text>
+    <text x="480" y="62" class="headline slide s3">B.E. CSE (AI &amp; ML) · AMCEC BENGALURU '27</text>
+    <text x="480" y="62" class="headline slide s4">ARCHITECT INTELLIGENT SYSTEMS · SHIP TO PROD</text>
+  </g>
+</svg>

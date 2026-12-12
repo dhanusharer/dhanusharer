@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116" fill="none">
+  <defs>
+    <linearGradient id="fw-bg" x1="0" y1="0" x2="960" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050813"/>
+      <stop offset="50%" stop-color="#080E20"/>
+      <stop offset="100%" stop-color="#050813"/>
+    </linearGradient>
+    <linearGradient id="fw-w1" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="fw-w2" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="fw-txt" x1="180" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect x="1" y="1" width="958" height="114" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .moto { font-family: 'Segoe UI', -apple-system, Inter, sans-serif; font-size: 15.5px; font-weight: 700; letter-spacing: 1.6px; fill: url(#fw-txt); }
+    .sig  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #8BA3C7; letter-spacing: 2px; }
+    .w1   { animation: wave1 9s ease-in-out infinite alternate; }
+    .w2   { animation: wave2 12s ease-in-out infinite alternate; }
+    @keyframes wave1 { 0% { transform: translateX(0px); } 100% { transform: translateX(-80px); } }
+    @keyframes wave2 { 0% { transform: translateX(-60px); } 100% { transform: translateX(40px); } }
+  </style>
+
+  <g clip-path="url(#fc)">
+    <rect x="1" y="1" width="958" height="114" rx="14" fill="url(#fw-bg)"/>
+    <path class="w1" d="M -80 78 Q 80 42 240 74 T 560 70 T 880 76 T 1120 68 L 1120 120 L -80 120 Z" fill="url(#fw-w1)"/>
+    <path class="w2" d="M -80 88 Q 100 58 280 86 T 640 82 T 960 88 T 1160 80 L 1160 120 L -80 120 Z" fill="url(#fw-w2)"/>
+    <path class="w1" d="M -80 78 Q 80 42 240 74 T 560 70 T 880 76 T 1120 68" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1.2" fill="none"/>
+  </g>
+  <rect x="1" y="1" width="958" height="114" rx="14" stroke="#172848" stroke-width="1.2" fill="none"/>
+
+  <text x="480" y="48" text-anchor="middle" class="moto">ARCHITECT INTELLIGENT SYSTEMS  ·  VERIFY EVERY INVARIANT  ·  SHIP TO PRODUCTION</text>
+  <text x="480" y="76" text-anchor="middle" class="sig">DHANUSH A G  //  CSE (AI &amp; ML) '27  //  BENGALURU, INDIA</text>
+</svg>

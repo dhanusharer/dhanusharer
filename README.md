@@ -1,23 +1,117 @@
-# 💫 About Me:
-I’m Dhanush AG, a CSE (AIML) student and aspiring AI Engineer passionate about building intelligent systems from the ground up. I focus on strengthening my foundations in Python, Data Structures & Algorithms, Machine Learning, and Deep Learning while exploring how AI works in real-world deployment. I enjoy diving deep into concepts rather than just using tools, whether it’s model optimization, backend development, or system design. Beyond tech, I love exploring new technologies, staying curious about emerging AI trends, playing cricket, and listening to music. I believe in consistent growth, learning in public, and building strong fundamentals to become a production-ready AI Engineer.
+<div align="center">
 
+<!-- ═══════════════════ ANIMATED NEURAL HUD HEADER ═══════════════════ -->
+<img src="assets/header-typing.svg" alt="Dhanush A G — AI Systems & Multi-Agent Engineer" width="100%" />
 
-## 🌐 Socials:
-https://www.linkedin.com/in/dhanusharer
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dhanusharer&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=dhanusharer&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dhanusharer&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!-- ═══════════════════ TRUE 3D HOLOGRAM HERO TERMINAL ═══════════════════ -->
+<picture>
+  <img src="assets/hero-3d.gif" alt="NEURAL HUD — 3D Hologram Particle Morph & System Telemetry" width="100%" />
+</picture>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=dhanusharer&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<br/><br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=dhanusharer&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<!-- ═══════════════════ DIRECT NETWORK LINKS ═══════════════════ -->
+<a href="https://www.linkedin.com/in/dhanusharer">
+  <img src="https://img.shields.io/badge/LINKEDIN-dhanusharer-060A16?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=0D1528" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:dhanusharer@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-dhanusharer%40gmail.com-060A16?style=for-the-badge&logo=gmail&logoColor=8B5CF6&labelColor=0D1528" alt="Email" />
+</a>
+&nbsp;
+<a href="https://trust-guard-ai-seven.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-FinShield_AML-060A16?style=for-the-badge&logo=vercel&logoColor=10B981&labelColor=0D1528" alt="FinShield Live Analytics" />
+</a>
+&nbsp;
+<a href="https://github.com/dhanusharer?tab=repositories">
+  <img src="https://img.shields.io/badge/LOCATION-Bengaluru_·_AMCEC_'27-060A16?style=for-the-badge&logo=googlemaps&logoColor=38BDF8&labelColor=0D1528" alt="Bengaluru, India" />
+</a>
 
----
-[![](https://visitcount.itsvg.in/api?id=dhanusharer&icon=0&color=0)](https://visitcount.itsvg.in)
+<br/><br/>
+<img src="assets/divider-neural.svg" alt="divider" width="100%" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+## ⚡ Live Telemetry & 3D Contribution Skyline
+
+<div align="center">
+
+<img src="assets/telemetry.svg" alt="Live GitHub Telemetry HUD — Contributions, Streak, 30-Day Activity & Languages" width="100%" />
+
+<br/>
+
+<img src="assets/profile-3d-contrib.svg" alt="3D Isometric GitHub Contribution Skyline" width="100%" />
+
+<br/>
+
+<img src="assets/snake-dark.svg" alt="Animated Neon Contribution Grid Snake" width="100%" />
+
+<br/>
+<img src="assets/divider-neural.svg" alt="divider" width="100%" />
+
+</div>
+
+## 🏗️ Flagship Engineering Systems
+
+<p align="center">
+  <a href="https://github.com/dhanusharer/AML-mule-detection">
+    <img src="assets/project-finshield.svg" alt="FinShield — AML Mule Account Detection (0.9819 AUC-ROC)" width="49%" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/dhanusharer/razo">
+    <img src="assets/project-razo.svg" alt="Resilient-Agent-Relay — Agentic Commerce Reliability Layer (0.03ms Policy)" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/dhanusharer/Bharath-Build">
+    <img src="assets/project-medtwin.svg" alt="MedTwin AI — Medication-Aware Healthcare Digital Twin (199 Tests)" width="49%" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/dhanusharer/sancharavyuha">
+    <img src="assets/project-sanchara.svg" alt="Sanchara Vyuha — Smart Bus Depot & Carbon Accounting (AWS Hacks 2026)" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/dhanusharer/multi-agents">
+    <img src="assets/project-kisan.svg" alt="Kisan Saathi — Multi-Agent AI System built with Google ADK & FastMCP" width="49%" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/dhanusharer/smartmeet-ai">
+    <img src="assets/project-smartmeet.svg" alt="SmartMeet AI — AI Chief of Staff for Every Meeting" width="49%" />
+  </a>
+</p>
+
+<div align="center">
+  <sub>
+    Also engineered <a href="https://github.com/dhanusharer/qp-set"><b>AMCEC QPSet</b></a> (role-governed exam authoring platform) ·
+    Exploring open-source internals across <b>Apache Airflow</b>, <b>Apache Beam</b>, <b>Apache Superset</b>, <b>Kestra</b> &amp; <b>CPython</b>.
+  </sub>
+  <br/><br/>
+  <img src="assets/divider-neural.svg" alt="divider" width="100%" />
+</div>
+
+## 🧠 Engineering Focus & Capability Matrix
+
+I'm **Dhanush A G**, a **B.E. CSE (AI & ML)** undergraduate at **AMC Engineering College, Bengaluru (Class of 2027)** focused on engineering **production-grade AI systems** — from deterministic policy guardrails for autonomous commerce agents to clinical digital twins, fraud detection pipelines, and cloud-scale optimization engines. I prefer going deep into fundamentals, writing verifiable test suites, and shipping systems that survive real-world constraints.
+
+| Domain | Core Capabilities | Verified Production Builds |
+| :--- | :--- | :--- |
+| **Agentic AI & Orchestration** | Multi-agent routing, Google ADK, FastMCP tool rails, deterministic policy containment (`0.03ms`), LLM verification | [`Resilient-Agent-Relay`](https://github.com/dhanusharer/razo) · [`Kisan Saathi`](https://github.com/dhanusharer/multi-agents) · [`SmartMeet AI`](https://github.com/dhanusharer/smartmeet-ai) |
+| **Applied ML & Forecasting** | Tabular SOTA (`LightGBM`, `HistGBM`), imbalanced fraud detection (`0.9819 AUC-ROC`), physiological digital twins | [`FinShield AML`](https://github.com/dhanusharer/AML-mule-detection) · [`MedTwin AI`](https://github.com/dhanusharer/Bharath-Build) |
+| **Optimization & Cloud AI** | Operations research (`Google OR-Tools`), carbon accounting pipelines, AWS S3 audit archival & CloudWatch telemetry | [`Sanchara Vyuha`](https://github.com/dhanusharer/sancharavyuha) |
+| **Full-Stack & Governance** | `FastAPI` + `React 18` + `TypeScript` control planes, `Prisma` / `PostgreSQL` RBAC workflows, `Pytest` & `Vitest` suites | [`AMCEC QPSet`](https://github.com/dhanusharer/qp-set) · [`SmartMeet AI`](https://github.com/dhanusharer/smartmeet-ai) |
+
+<br/>
+
+<div align="center">
+
+<img src="assets/stack-matrix.svg" alt="Production Architecture Tech Ecosystem Matrix" width="100%" />
+
+<br/><br/>
+
+<!-- ═══════════════════ ANIMATED CYBER-WAVE SIGN-OFF ═══════════════════ -->
+<img src="assets/footer-wave.svg" alt="Architect intelligent systems. Verify every invariant. Ship to production." width="100%" />
+
+</div>
