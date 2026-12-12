@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ═══════════════════ ANIMATED NEURAL HUD HEADER ═══════════════════ -->
-<img src="assets/header-typing.svg" alt="Dhanush A G — AI Systems & Multi-Agent Engineer" width="100%" />
+<img src="assets/header-typing.svg" alt="Dhanush A G — CSE (AI & ML) Student & AI Builder" width="100%" />
 
 <!-- ═══════════════════ TRUE 3D HOLOGRAM HERO TERMINAL ═══════════════════ -->
 <picture>
@@ -94,7 +94,7 @@
 
 ## 🧠 Engineering Focus & Capability Matrix
 
-I'm **Dhanush A G**, a **B.E. CSE (AI & ML)** undergraduate at **AMC Engineering College, Bengaluru (Class of 2027)** focused on engineering **production-grade AI systems** — from deterministic policy guardrails for autonomous commerce agents to clinical digital twins, fraud detection pipelines, and cloud-scale optimization engines. I prefer going deep into fundamentals, writing verifiable test suites, and shipping systems that survive real-world constraints.
+I'm **Dhanush A G**, a **B.E. CSE (AI & ML) student** at **AMC Engineering College, Bengaluru (Class of 2027)** and an aspiring AI Engineer passionate about building real-world intelligent systems from the ground up — from deterministic policy guardrails for autonomous commerce agents to clinical digital twins, fraud detection pipelines, and cloud-scale optimization engines. I believe in strong fundamentals, verifiable test suites, and learning in public by shipping end-to-end systems.
 
 | Domain | Core Capabilities | Verified Production Builds |
 | :--- | :--- | :--- |

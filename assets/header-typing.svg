@@ -56,9 +56,9 @@
 
   <!-- Cycling Headlines -->
   <g text-anchor="middle" filter="url(#glow-sm)">
-    <text x="480" y="62" class="headline slide s1">AI SYSTEMS &amp; MULTI-AGENT ENGINEER</text>
-    <text x="480" y="62" class="headline slide s2">LLMs · DEEP LEARNING · DETERMINISTIC POLICY</text>
-    <text x="480" y="62" class="headline slide s3">B.E. CSE (AI &amp; ML) · AMCEC BENGALURU '27</text>
-    <text x="480" y="62" class="headline slide s4">ARCHITECT INTELLIGENT SYSTEMS · SHIP TO PROD</text>
+    <text x="480" y="62" class="headline slide s1">CSE (AI &amp; ML) STUDENT · AI BUILDER</text>
+    <text x="480" y="62" class="headline slide s2">MULTI-AGENT AI · DEEP LEARNING · ML SYSTEMS</text>
+    <text x="480" y="62" class="headline slide s3">AMC ENGINEERING COLLEGE · BENGALURU '27</text>
+    <text x="480" y="62" class="headline slide s4">LEARN IN PUBLIC · BUILD REAL SYSTEMS · SHIP</text>
   </g>
 </svg>
