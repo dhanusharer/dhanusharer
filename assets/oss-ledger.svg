@@ -23,7 +23,7 @@
 
   <!-- Right-Aligned Summary Counters -->
   <text x="936" y="48" text-anchor="end" class="kpi">
-    <tspan fill="#F472B6">6 MERGED</tspan>   ·   <tspan fill="#22D3EE">4 IN REVIEW</tspan>   ·   <tspan fill="#F59E0B">13 ISSUES</tspan>   ·   <tspan fill="#34D399">7+ UPSTREAM REPOS</tspan>
+    <tspan fill="#F472B6">6 MERGED</tspan>   ·   <tspan fill="#22D3EE">4 IN REVIEW</tspan>   ·   <tspan fill="#F59E0B">14 ISSUES</tspan>   ·   <tspan fill="#34D399">7+ UPSTREAM REPOS</tspan>
   </text>
 
   <line x1="24" y1="68" x2="936" y2="68" stroke="#21262D" stroke-width="1"/>
