@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="176" viewBox="0 0 1120 176" fill="none">
+  <defs>
+    <linearGradient id="osc-g" x1="0" y1="68" x2="0" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scan-g" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .hdr  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; letter-spacing: 2px; fill: #8B949E; }
+    .num  { font-family: 'Inter', 'Segoe UI', -apple-system, sans-serif; font-size: 32px; font-weight: 800; letter-spacing: -1px; fill: #F0F6FC; }
+    .ice  { fill: #00E5FF; }
+    .lbl  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9.5px; letter-spacing: 1.4px; fill: #7D8590; }
+    .sub  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; fill: #C9D1D9; }
+    .ln   { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11.5px; font-weight: 600; fill: #C9D1D9; }
+    .lp   { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; fill: #7D8590; }
+    .scan { animation: sc 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    @keyframes sc { 0% { transform: translateX(-160px); } 100% { transform: translateX(1140px); } }
+    .dot  { animation: dp 2.2s ease-in-out infinite; }
+    @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+
+  <rect width="1120" height="176" fill="#0D1117"/>
+
+  <!-- Precision Corner Reticles & Top Hairline with Animated Optical Scan Sweep -->
+  <line x1="22" y1="14" x2="1098" y2="14" stroke="#21262D" stroke-width="1"/>
+  <rect x="0" y="13.5" width="140" height="1.5" fill="url(#scan-g)" class="scan"/>
+  <line x1="22" y1="164" x2="1098" y2="164" stroke="#21262D" stroke-width="1"/>
+
+  <circle cx="30" cy="32" r="3" fill="#00E5FF" class="dot"/>
+  <text x="42" y="35.5" class="hdr">TELEMETRY // GITHUB ENGINE</text>
+  <text x="1096" y="35.5" text-anchor="end" class="hdr">AUTO-SYNC · 2026-12-17 UTC</text>
+
+  <!-- KPI BLOCK 1: TOTAL COMMITS -->
+  <text x="28" y="92" class="num">588</text>
+  <text x="28" y="112" class="lbl">COMMITS (365D)</text>
+  <text x="28" y="132" class="sub">320 active days</text>
+
+  <line x1="176" y1="58" x2="176" y2="142" stroke="#21262D"/>
+
+  <!-- KPI BLOCK 2: STREAK -->
+  <text x="198" y="92" class="num ice">320d</text>
+  <text x="198" y="112" class="lbl">ACTIVE STREAK</text>
+  <text x="198" y="132" class="sub">320d best · 24/day peak</text>
+
+  <line x1="342" y1="58" x2="342" y2="142" stroke="#21262D"/>
+
+  <!-- KPI BLOCK 3: REPOSITORIES -->
+  <text x="364" y="92" class="num">32</text>
+  <text x="364" y="112" class="lbl">REPOSITORIES</text>
+  <text x="364" y="132" class="sub">25 original builds</text>
+
+  <line x1="444" y1="58" x2="444" y2="142" stroke="#21262D"/>
+
+  <!-- BLOCK 4: 30-DAY OSCILLOSCOPE -->
+  <text x="466" y="60" class="lbl">30-DAY VELOCITY OSCILLOSCOPE</text>
+  <text x="752" y="60" text-anchor="end" class="lbl" fill="#00E5FF">43 COMMITS</text>
+  <line x1="466" y1="96" x2="752" y2="96" stroke="#161B22" stroke-dasharray="2 3"/>
+  <line x1="466" y1="124" x2="752" y2="124" stroke="#21262D"/>
+  <path d="M 466.0 111.5 L 475.9 99.0 L 485.7 111.5 L 495.6 111.5 L 505.4 99.0 L 515.3 111.5 L 525.2 99.0 L 535.0 111.5 L 544.9 111.5 L 554.8 111.5 L 564.6 86.5 L 574.5 111.5 L 584.3 111.5 L 594.2 99.0 L 604.1 111.5 L 613.9 111.5 L 623.8 111.5 L 633.7 111.5 L 643.5 99.0 L 653.4 111.5 L 663.2 111.5 L 673.1 111.5 L 683.0 99.0 L 692.8 111.5 L 702.7 86.5 L 712.6 111.5 L 722.4 111.5 L 732.3 111.5 L 742.1 111.5 L 752.0 74.0 L 752.0 124.0 L 466.0 124.0 Z" fill="url(#osc-g)"/>
+  <path d="M 466.0 111.5 L 475.9 99.0 L 485.7 111.5 L 495.6 111.5 L 505.4 99.0 L 515.3 111.5 L 525.2 99.0 L 535.0 111.5 L 544.9 111.5 L 554.8 111.5 L 564.6 86.5 L 574.5 111.5 L 584.3 111.5 L 594.2 99.0 L 604.1 111.5 L 613.9 111.5 L 623.8 111.5 L 633.7 111.5 L 643.5 99.0 L 653.4 111.5 L 663.2 111.5 L 673.1 111.5 L 683.0 99.0 L 692.8 111.5 L 702.7 86.5 L 712.6 111.5 L 722.4 111.5 L 732.3 111.5 L 742.1 111.5 L 752.0 74.0" stroke="#00E5FF" stroke-width="1.6" fill="none"/>
+  <circle cx="752.0" cy="74.0" r="3.2" fill="#00E5FF" class="dot"/>
+
+  <line x1="774" y1="58" x2="774" y2="142" stroke="#21262D"/>
+
+  <!-- BLOCK 5: LANGUAGE DISTRIBUTION -->
+  <text x="796" y="60" class="lbl">LANGUAGE DISTRIBUTION</text>
+  <rect x="796" y="76" width="294" height="5" fill="#161B22"/>
+  <rect x="796.0" y="76" width="115.5" height="5" fill="#E6EDF3"/><rect x="911.5" y="76" width="114.1" height="5" fill="#00E5FF"/><rect x="1025.6" y="76" width="59.4" height="5" fill="#7D8590"/><rect x="1085.0" y="76" width="5.0" height="5" fill="#30363D"/>
+  <rect x="796" y="97" width="7" height="7" fill="#E6EDF3"/><text x="810" y="104" class="ln">Python</text><text x="928" y="104" text-anchor="end" class="lp">39.3%</text><rect x="946" y="97" width="7" height="7" fill="#00E5FF"/><text x="960" y="104" class="ln">Jupyter</text><text x="1078" y="104" text-anchor="end" class="lp">38.8%</text><rect x="796" y="121" width="7" height="7" fill="#7D8590"/><text x="810" y="128" class="ln">TypeScript</text><text x="928" y="128" text-anchor="end" class="lp">20.2%</text><rect x="946" y="121" width="7" height="7" fill="#30363D"/><text x="960" y="128" class="ln">Other</text><text x="1078" y="128" text-anchor="end" class="lp">1.7%</text>
+</svg>

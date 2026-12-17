@@ -1,8 +1,7 @@
-name: Sync Midnight Studio Bonsai & OSS Ledger
+name: Sync Obsidian Engine Telemetry
 
 on:
   schedule:
-    # Auto-grow the Neural Bonsai & refresh the Open Source Split-Flap Ledger every 12h
     - cron: "0 */12 * * *"
   workflow_dispatch:
 
@@ -10,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  sync-studio:
+  sync-telemetry:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,21 +20,21 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Grow Bioluminescent Neural Bonsai Tree SVG
+      - name: Generate Live GitHub Telemetry SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: dhanusharer
-        run: python scripts/generate_neural_bonsai.py
+        run: python scripts/generate_telemetry_pro.py
 
-      - name: Refresh Open Source Split-Flap Dispatch Ledger
+      - name: Generate Upstream Open Source PR Ledger SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: dhanusharer
-        run: python scripts/generate_oss_ledger.py
+        run: python scripts/generate_oss_pro.py
 
-      - name: Commit & Push Updated Studio Assets
+      - name: Commit & Push Updated Telemetry SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/neural-bonsai.svg assets/oss-ledger.svg
-          git diff --staged --quiet || (git commit -m "chore(studio): bloom neural bonsai & sync OSS dispatch board" && git push)
+          git add assets/telemetry-pro.svg assets/oss-pro.svg
+          git diff --staged --quiet || (git commit -m "chore(telemetry): sync live GitHub metrics & upstream OSS ledger" && git push)

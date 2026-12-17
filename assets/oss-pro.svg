@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="344" viewBox="0 0 1120 344" fill="none">
+  <style>
+    .hdr { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; letter-spacing: 2px; fill: #8B949E; }
+    .kpi { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 700; fill: #C9D1D9; letter-spacing: 0.8px; }
+    .col { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9px; letter-spacing: 1.6px; fill: #6E7681; }
+    .rp  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11.5px; font-weight: 700; fill: #F0F6FC; }
+    .nm  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11.5px; fill: #00E5FF; }
+    .ds  { font-family: 'Inter', 'Segoe UI', -apple-system, sans-serif; font-size: 12px; fill: #C9D1D9; }
+    .st  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 9px; font-weight: 700; letter-spacing: 1.1px; }
+    .ft  { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 10px; fill: #7D8590; letter-spacing: 0.6px; }
+    .dot { animation: dp 2.2s ease-in-out infinite; }
+    @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+
+  <rect width="1120" height="344" fill="#0D1117"/>
+  <line x1="22" y1="14" x2="1098" y2="14" stroke="#21262D"/>
+  <line x1="22" y1="332" x2="1098" y2="332" stroke="#21262D"/>
+
+  <circle cx="30" cy="34" r="3" fill="#00E5FF" class="dot"/>
+  <text x="42" y="37.5" class="hdr">UPSTREAM OPEN SOURCE // VERIFIED PULL REQUEST LEDGER</text>
+  <text x="1096" y="37.5" text-anchor="end" class="kpi">
+    <tspan fill="#F0F6FC">7 MERGED</tspan>  ·  <tspan fill="#00E5FF">3 IN REVIEW</tspan>  ·  <tspan fill="#8B949E">15 ISSUES  ·  7+ REPOS</tspan>
+  </text>
+
+  <line x1="22" y1="54" x2="1098" y2="54" stroke="#21262D"/>
+  <text x="34" y="72" class="col">UPSTREAM REPOSITORY</text>
+  <text x="248" y="72" class="col">PR</text>
+  <text x="328" y="72" class="col">ENGINEERING CHANGE</text>
+  <text x="1041" y="72" text-anchor="middle" class="col">STATE</text>
+
+  
+        <rect x="22" y="80" width="1076" height="24" fill="#11161E"/>
+        <text x="34" y="96" class="rp">kestra-io/kestra</text>
+        <text x="248" y="96" class="nm">#18816</text>
+        <text x="328" y="96" class="ds">feat(core): PurgeMetrics task and bulk metric purging</text>
+        <rect x="996" y="83.5" width="90" height="17" rx="2" fill="#E6EDF3" stroke="#E6EDF3" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="95.5" text-anchor="middle" class="st" fill="#0D1117">MERGED</text>
+        
+        <rect x="22" y="107" width="1076" height="24" fill="#0D1117"/>
+        <text x="34" y="123" class="rp">kestra-io/kestra</text>
+        <text x="248" y="123" class="nm">#23286</text>
+        <text x="328" y="123" class="ds">fix(core): purge outputs, checkpoints &amp; searchable data on execution delete</text>
+        <rect x="996" y="110.5" width="90" height="17" rx="2" fill="#E6EDF3" stroke="#E6EDF3" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="122.5" text-anchor="middle" class="st" fill="#0D1117">MERGED</text>
+        
+        <rect x="22" y="134" width="1076" height="24" fill="#11161E"/>
+        <text x="34" y="150" class="rp">kestra-io/kestra</text>
+        <text x="248" y="150" class="nm">#22999</text>
+        <text x="328" y="150" class="ds">test(flows): unit tests for useBlockSelection &amp; path helpers (#22831)</text>
+        <rect x="996" y="137.5" width="90" height="17" rx="2" fill="#E6EDF3" stroke="#E6EDF3" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="149.5" text-anchor="middle" class="st" fill="#0D1117">MERGED</text>
+        
+        <rect x="22" y="161" width="1076" height="24" fill="#0D1117"/>
+        <text x="34" y="177" class="rp">kestra-io/kestra</text>
+        <text x="248" y="177" class="nm">#18216</text>
+        <text x="328" y="177" class="ds">fix(ui): preserve plugin docs on refresh &amp; Copilot spacing (#17989)</text>
+        <rect x="996" y="164.5" width="90" height="17" rx="2" fill="#E6EDF3" stroke="#E6EDF3" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="176.5" text-anchor="middle" class="st" fill="#0D1117">MERGED</text>
+        
+        <rect x="22" y="188" width="1076" height="24" fill="#11161E"/>
+        <text x="34" y="204" class="rp">fossasia/voxbento</text>
+        <text x="248" y="204" class="nm">#1418</text>
+        <text x="328" y="204" class="ds">fix(auth): return HTTP 400 on non-string JSON fields in auth API</text>
+        <rect x="996" y="191.5" width="90" height="17" rx="2" fill="#E6EDF3" stroke="#E6EDF3" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="203.5" text-anchor="middle" class="st" fill="#0D1117">MERGED</text>
+        
+        <rect x="22" y="215" width="1076" height="24" fill="#0D1117"/>
+        <text x="34" y="231" class="rp">apache/beam</text>
+        <text x="248" y="231" class="nm">#40768</text>
+        <text x="328" y="231" class="ds">feat(dataframes): support pandas 3+ across DataFrames API</text>
+        <rect x="996" y="218.5" width="90" height="17" rx="2" fill="#0A1C24" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="230.5" text-anchor="middle" class="st" fill="#00E5FF">IN REVIEW</text>
+        
+        <rect x="22" y="242" width="1076" height="24" fill="#11161E"/>
+        <text x="34" y="258" class="rp">fossasia/voxbento</text>
+        <text x="248" y="258" class="nm">#1536</text>
+        <text x="328" y="258" class="ds">feat(booth): live coordinator notices &amp; interpreter signal alerts</text>
+        <rect x="996" y="245.5" width="90" height="17" rx="2" fill="#0A1C24" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="257.5" text-anchor="middle" class="st" fill="#00E5FF">IN REVIEW</text>
+        
+        <rect x="22" y="269" width="1076" height="24" fill="#0D1117"/>
+        <text x="34" y="285" class="rp">apache/airflow</text>
+        <text x="248" y="285" class="nm">#74515</text>
+        <text x="328" y="285" class="ds">docs(core): remove obsolete heartbeat timeout reproduction section</text>
+        <rect x="996" y="272.5" width="90" height="17" rx="2" fill="#0A1C24" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="0.9"/>
+        <text x="1041" y="284.5" text-anchor="middle" class="st" fill="#00E5FF">IN REVIEW</text>
+        
+
+  <line x1="22" y1="304" x2="1098" y2="304" stroke="#21262D"/>
+  <text x="28" y="322" class="ft">ADDITIONAL UPSTREAM ACTIVITY: <tspan fill="#C9D1D9">python/mypy · python/cpython · calcom/cal.diy</tspan></text>
+  <text x="1096" y="322" text-anchor="end" class="ft">SYNCED 2026-12-17 UTC</text>
+</svg>
