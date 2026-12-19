@@ -72,6 +72,8 @@
 | **`fossasia/voxbento`** | `feat(mission-control, booth): live coordinator notices and interpreter signal alerts` | [`#1536`](https://github.com/fossasia/voxbento/pull/1536) | `IN REVIEW` |
 | **`apache/airflow`** | `Remove obsolete heartbeat timeout reproduction section from docs` | [`#74515`](https://github.com/apache/airflow/pull/74515) | `IN REVIEW` |
 
+<sub>Also authored <a href="https://github.com/dhanusharer/git-contribution-guide"><b>git-contribution-guide</b></a> — a practical walkthrough for first-time open-source contributors.</sub>
+
 <br/>
 
 ## Focus & Stack
