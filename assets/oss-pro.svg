@@ -19,7 +19,7 @@
   <circle cx="30" cy="34" r="3" fill="#00E5FF" class="dot"/>
   <text x="42" y="37.5" class="hdr">UPSTREAM OPEN SOURCE // VERIFIED PULL REQUEST LEDGER</text>
   <text x="1096" y="37.5" text-anchor="end" class="kpi">
-    <tspan fill="#F0F6FC">7 MERGED</tspan>  ·  <tspan fill="#00E5FF">3 IN REVIEW</tspan>  ·  <tspan fill="#8B949E">15 ISSUES  ·  7+ REPOS</tspan>
+    <tspan fill="#F0F6FC">7 MERGED</tspan>  ·  <tspan fill="#00E5FF">3 IN REVIEW</tspan>  ·  <tspan fill="#8B949E">16 ISSUES  ·  8+ REPOS</tspan>
   </text>
 
   <line x1="22" y1="54" x2="1098" y2="54" stroke="#21262D"/>
