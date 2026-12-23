@@ -19,7 +19,7 @@
   <circle cx="30" cy="34" r="3" fill="#00E5FF" class="dot"/>
   <text x="42" y="37.5" class="hdr">UPSTREAM OPEN SOURCE // VERIFIED PULL REQUEST LEDGER</text>
   <text x="1096" y="37.5" text-anchor="end" class="kpi">
-    <tspan fill="#F0F6FC">7 MERGED</tspan>  ·  <tspan fill="#00E5FF">3 IN REVIEW</tspan>  ·  <tspan fill="#8B949E">16 ISSUES  ·  8+ REPOS</tspan>
+    <tspan fill="#F0F6FC">7 MERGED</tspan>  ·  <tspan fill="#00E5FF">2 IN REVIEW</tspan>  ·  <tspan fill="#8B949E">16 ISSUES  ·  8+ REPOS</tspan>
   </text>
 
   <line x1="22" y1="54" x2="1098" y2="54" stroke="#21262D"/>
@@ -83,10 +83,10 @@
         <text x="248" y="285" class="nm">#74515</text>
         <text x="328" y="285" class="ds">docs(core): remove obsolete heartbeat timeout reproduction section</text>
         <rect x="996" y="272.5" width="90" height="17" rx="2" fill="#0A1C24" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="0.9"/>
-        <text x="1041" y="284.5" text-anchor="middle" class="st" fill="#00E5FF">IN REVIEW</text>
+        <text x="1041" y="284.5" text-anchor="middle" class="st" fill="#00E5FF">CLOSED</text>
         
 
   <line x1="22" y1="304" x2="1098" y2="304" stroke="#21262D"/>
   <text x="28" y="322" class="ft">ADDITIONAL UPSTREAM ACTIVITY: <tspan fill="#C9D1D9">python/mypy · python/cpython · calcom/cal.diy</tspan></text>
-  <text x="1096" y="322" text-anchor="end" class="ft">SYNCED 2026-12-22 UTC</text>
+  <text x="1096" y="322" text-anchor="end" class="ft">SYNCED 2026-12-23 UTC</text>
 </svg>
